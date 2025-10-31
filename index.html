@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Melhor Barbearia de Tianguá | Agende Agora</title>
+  <meta name="description" content="Barbearia em Tianguá especializada em cortes modernos. Agende online seu horário. Atendimento das 9h às 18h.">
+  <style>
+    :root {
+    --primary-color: #e63946;
+    --secondary-color: #1d3557;
+    --accent-color: #457b9d;
+    --text-color: #333;
+    --bg-light: #fdfdfd;
+    --bg-dark: #111;
+    --font-base: 'Segoe UI', sans-serif;
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: var(--font-base);
+        background-color: var(--bg-light);
+        color: var(--text-color);
+        line-height: 1.6;
+        scroll-behavior: smooth;
+    }
+
+    header {
+        background: url('https://besenledlight.com/wp-content/uploads/2024/12/modern-barbershop-interior.webp') center/cover no-repeat;
+        color: #fff;
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 2.8rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    header p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+
+    .cta-button {
+        background-color: var(--primary-color);
+        color: #fff;
+        padding: 15px 30px;
+        font-size: 1.1rem;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+    .cta-button:hover {
+        background-color: #d62828;
+    }
+
+    section {
+        padding: 60px 20px;
+        max-width: 960px;
+        margin: auto;
+    }
+
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        color: var(--secondary-color);
+    }
+
+    ul {
+        list-style: none;
+        padding-left: 0;
+    }
+
+    ul li {
+        margin-bottom: 10px;
+        font-size: 1.1rem;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 12px;
+        font-size: 1rem;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        transition: border-color 0.3s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+        border-color: var(--accent-color);
+        outline: none;
+    }
+
+    button[type="submit"] {
+        background-color: var(--secondary-color);
+        color: #fff;
+        padding: 14px 28px;
+        font-size: 1rem;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+    button[type="submit"]:hover {
+        background-color: var(--accent-color);
+    }
+
+    .testimonials, .portfolio {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .testimonial {
+        background-color: #f1f1f1;
+        padding: 20px;
+        border-radius: 8px;
+        flex: 1 1 280px;
+        font-size: 1rem;
+    }
+
+    .portfolio {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .portfolio img {
+        width: 100%;
+        max-width: 280px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .portfolio img:hover {
+        transform: scale(1.03);
+    }
+
+
+    footer {
+        background-color: var(--bg-dark);
+        color: #ccc;
+        text-align: center;
+        padding: 30px 20px;
+        font-size: 0.9rem;
+    }
+
+    .whatsapp-button {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #25d366;
+        color: white;
+        padding: 16px;
+        border-radius: 50%;
+        font-size: 24px;
+        text-align: center;
+        z-index: 1000;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        transition: transform 0.3s ease;
+    }
+
+    .whatsapp-button:hover {
+        transform: scale(1.1);
+    }
+
+    @media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .cta-button {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .testimonials, .portfolio {
+        flex-direction: column;
+    }
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Melhor Barbearia de Tianguá</h1>
+    <p>Especialistas em cortes modernos na Serra da Ibiapaba</p>
+    <button class="cta-button" onclick="document.getElementById('agendamento').scrollIntoView()">Agende Agora Seu Horário</button>
+  </header>
+
+  <section id="valores">
+    <h2>Por que escolher a gente?</h2>
+    <ul>
+      <li>✂️ Especialidade em cortes modernos e barba na navalha</li>
+      <li>❄️ Ambiente climatizado e confortável</li>
+      <li>🧔 Atendimento personalizado e pontual</li>
+      <li>📍 Localização central em Tianguá</li>
+    </ul>
+  </section>
+
+  <section id="agendamento">
+    <h2>Agendamento Online</h2>
+    <form id="formAgendamento">
+      <div class="form-group">
+        <input type="text" id="nome" placeholder="Seu nome" required />
+      </div>
+      <div class="form-group">
+        <input type="tel" id="telefone" placeholder="Telefone (DDD 88)" required />
+      </div>
+      <div class="form-group">
+        <select id="servico" required>
+          <option value="">Escolha o serviço</option>
+          <option value="Corte Masculino">Corte Masculino</option>
+          <option value="Barba">Barba</option>
+          <option value="Combo Corte + Barba">Combo Corte + Barba</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <input type="date" id="data" required />
+      </div>
+      <div class="form-group">
+        <input type="time" id="hora" required />
+      </div>
+      <button type="submit">Agendar</button>
+      <p id="mensagemSucesso"></p>
+    </form>
+  </section>
+
+  <section id="depoimentos">
+    <h2>Clientes Satisfeitos</h2>
+    <div class="testimonials">
+      <div class="testimonial">⭐️⭐️⭐️⭐️⭐️<br>“Melhor corte que já fiz em Tianguá!” – Rafael S.</div>
+      <div class="testimonial">⭐️⭐️⭐️⭐️⭐️<br>“Ambiente top e atendimento excelente.” – João M.</div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>Nosso Portfólio</h2>
+    <div class="portfolio">
+      <img src="https://i.pinimg.com/originals/41/57/6e/41576e745442d539dbbba5773640764a.jpg" alt="Corte moderno masculino" />
+      <img src="https://blog.cuecastore.com.br/wp-content/uploads/2020/08/barba-com-navalha.jpg" alt="Barba na navalha" />
+      <img src="https://unhasdecoradas2025.com.br/wp-content/uploads/2024/09/Low-Fade-com-Slicked-Back-Imagem-Fresh-Fades.jpg" alt="Corte degradê estiloso" />
+      <img src="https://casaeconstrucao.vivadecora.com.br/wp-content/uploads/2020/11/A-lumin%C3%A1ria-trilho-traz-uma-nova-perspectiva-par-aa-decora%C3%A7%C3%A3o-de-barbearia.-Fonte-Pinterest.jpg" alt="Ambiente da barbearia" />
+    </div>
+  </section>
+  
+
+  <section id="contato">
+    <h2>Informações de Contato</h2>
+    <p>📍 Rua Principal, 456 – Centro, Tianguá/CE</p>
+    <p>📞 (88) 99999-0000</p>
+    <p>🕘 Segunda a Sábado – 9h às 18h</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Barbearia Tianguá. Todos os direitos reservados.</p>
+  </footer>
+
+  <a class="whatsapp-button" href="https://wa.me/5588999990000" target="_blank">💬</a>
+
+  <script>
+    document.getElementById('formAgendamento').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value;
+      const servico = document.getElementById('servico').value;
+      const data = document.getElementById('data').value;
+      const hora = document.getElementById('hora').value;
+
+      if (nome && servico && data && hora) {
+        document.getElementById('mensagemSucesso').textContent =
+          `Obrigado, ${nome}! Seu horário para ${servico} foi agendado para ${data} às ${hora}.`;
+        this.reset();
+      } else {
+        document.getElementById('mensagemSucesso').textContent =
+          'Preencha todos os campos obrigatórios.';
+      }
+    });
+  </script>
+
+</body>
+</html>
